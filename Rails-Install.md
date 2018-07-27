@@ -20,3 +20,21 @@ $ bundle exec rails new . -d mysql
 $ bundle exec rails new . -d postgresql
 ```
 
+## sqlite3 例
+
+```
+$ bundle exec rails g model Article title:string content:text
+$ bundle exec rake db:migrate
+$ bundle exec rails db
+
+sqlite> .databases
+seq  name             file
+---  ---------------  ----------------------------------------------------------
+0    main             /home/vagrant/work/db/development.sqlite3
+
+sqlite> .tables
+ar_internal_metadata  articles              schema_migrations
+
+sqlite> .schema articles
+CREATE TABLE "articles" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar, "content" text, "created_at" datetime NOT NULL, "updated_at" datetime NOT NULL);
+```
