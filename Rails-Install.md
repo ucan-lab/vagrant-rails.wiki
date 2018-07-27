@@ -28,6 +28,7 @@ $ bundle exec rails new . -d postgresql
 ```
 $ bundle exec rails g model Article title:string content:text
 $ bundle exec rake db:migrate
+$ bundle exec rails r 'Article.create(title: "hello", content: "world")'
 $ bundle exec rails db
 
 sqlite> .databases
@@ -40,4 +41,9 @@ ar_internal_metadata  articles              schema_migrations
 
 sqlite> .schema articles
 CREATE TABLE "articles" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "title" varchar, "content" text, "created_at" datetime NOT NULL, "updated_at" datetime NOT NULL);
+
+sqlite> select * from articles;
+1|hello|world|2018-07-27 15:23:23.363723|2018-07-27 15:23:23.363723
+
+sqlite> .exit
 ```
