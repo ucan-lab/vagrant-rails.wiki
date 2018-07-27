@@ -9,7 +9,10 @@ $ sed -i -e "s/# gem \"rails\"/gem \"rails\"/" Gemfile
 $ bundle install --path vendor/bundle
 $ bundle exec rails new .
 $ bundle exec spring binstub --all
+$ bundle exec rails s -b 0.0.0.0
 ```
+
+http://192.168.33.99:3000
 
 デフォルトだとsqlite3の設定になります。
 
