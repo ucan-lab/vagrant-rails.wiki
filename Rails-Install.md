@@ -14,8 +14,9 @@ $ bundle exec spring binstub --all
 デフォルトだとsqlite3の設定になります。
 
 ```
-* MySQL
+* MySQLの場合
 $ bundle exec rails new . -d mysql
-* PostgreSQL
+* PostgreSQLの場合
 $ bundle exec rails new . -d postgresql
 ```
+
